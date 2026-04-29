@@ -1,0 +1,6 @@
+{
+  "name": "CLARITY",
+  "description": "AI-powered emotional manipulation detector to help identify gaslighting techniques in text conversations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
